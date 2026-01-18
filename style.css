@@ -1,4 +1,4 @@
-.inter{
+.inter {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
@@ -9,27 +9,78 @@
   background: url("images/Banner\ Image.png") no-repeat;
   background-size: cover;
   position: relative;
-  z-index: 1;
   margin: 20px auto 10px;
   border-radius: 16px;
   overflow: hidden;
+}
+
+
+.banner-text {
+  position: absolute;
+  background: linear-gradient(to bottom, #efd483, #f1bc53);
+  background-clip: text;
+  color: transparent;
+  font-size: 85px;
+  left: 20px;
+  top: 70px;
+  text-align: center;
+}
+.discount {
+  width: 800px;
+  margin: 110px auto 20px;
+  text-align: center;
+}
+.discount h1 {
+  font-size: 90px;
+  color: rgba(255, 0, 0, 1);
+  font-weight: bold;
+}
+.discount h5 {
+  font-size: 24px;
+  font-weight: 500;
+  color: rgba(255, 0, 0, 1);
+  margin-bottom: 0;
+}
+.discount h3 {
+  font-size: 48px;
+  color: #070211;
+  font-weight: bold;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+.discount img {
+  margin-top: 48px;
+}
+/* join section styles */
+
+.merriweather {
+  font-family: "Merriweather", serif;
+}
+.join-sec {
+  width: 1320px;
+  height: 600px;
+  background: url("images/Vectorrr.png") no-repeat;
+  background-size: cover;
+  margin: 20px auto 10px;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+.join-sec-text{
+  position: relative;
+  z-index: 1;
+}
+.join-sec-text h1{
+  color: #ffffff;
+  font-size: 65px;
+}
+.join-sec-text p{
+  color: #ffffff;
 }
 .shade {
   width: 1320px;
   height: 600px;
   background: linear-gradient(to bottom, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0));
-  position: relative;
-  z-index: 2;
-}
-.banner-text {
   position: absolute;
-  z-index: 3;
-  background: linear-gradient(to bottom, #efd483, #f1bc53);
-  background-clip: text;
-  color: transparent;
-
-  font-size: 85px;
-  left: 20px;
-  top: 70px;
-  text-align: center;
+  z-index: 0;
 }
