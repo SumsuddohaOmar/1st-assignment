@@ -1,0 +1,35 @@
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.banner {
+  width: 1320px;
+  height: 600px;
+  background: url("images/Banner\ Image.png") no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 1;
+  margin: 20px auto 10px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.shade {
+  width: 1320px;
+  height: 600px;
+  background: linear-gradient(to bottom, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0));
+  position: relative;
+  z-index: 2;
+}
+.banner-text {
+  position: absolute;
+  z-index: 3;
+  background: linear-gradient(to bottom, #efd483, #f1bc53);
+  background-clip: text;
+  color: transparent;
+
+  font-size: 85px;
+  left: 20px;
+  top: 70px;
+  text-align: center;
+}
